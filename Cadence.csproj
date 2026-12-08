@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Cadence</AssemblyName>
+    <RootNamespace>Cadence</RootNamespace>
+    <Product>Cadence</Product>
+    <Version>1.1.0</Version>
+    <ApplicationIcon>Assets\cadence.ico</ApplicationIcon>
+    <Company>Cadence</Company>
+    <Description>Cadence — learn to type with ten fingers</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\cadence.ico" />
+    <Resource Include="Assets\cadence-256.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio.Core" Version="2.2.1" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <PackageReference Include="NAudio.WinMM" Version="2.2.1" />
+  </ItemGroup>
+
+</Project>
+

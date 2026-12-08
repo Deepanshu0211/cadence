@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><title>Cadence</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C2C2E"/><stop offset="1" stop-color="#1C1C1E"/></linearGradient></defs>
+<rect width="256" height="256" rx="58" fill="url(#g)"/>
+<g transform="translate(124 128) scale(0.74) translate(-128 -128)">
+<path fill="#F5F5F7" d="M76 136H128A24 24 0 0 1 152 160V200A24 24 0 0 1 128 224H76A24 24 0 0 1 52 200V160A24 24 0 0 1 76 136Z"/>
+<rect x="86" y="192" width="40" height="16" rx="8" fill="#FF9F0A"/>
+<rect x="134" y="32" width="18" height="120" rx="9" fill="#F5F5F7"/><path fill="#F5F5F7" d="M143 32C186 46 214 74 204 128C198 104 178 84 143 76Z"/></g></svg>
