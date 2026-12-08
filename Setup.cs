@@ -11,6 +11,19 @@ public static class Setup
     public const string AppName = "Cadence";
     const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\Cadence";
 
+    [System.Runtime.InteropServices.DllImport("kernel32.dll", CharSet = System.Runtime.InteropServices.CharSet.Unicode)]
+    static extern int GetCurrentPackageFullName(ref int length, System.Text.StringBuilder name);
+
+    /// True when running from an MSIX package (e.g. installed from the Microsoft Store).
+    public static bool IsPackaged
+    {
+        get
+        {
+            try { int len = 0; return GetCurrentPackageFullName(ref len, null) != 15700; } // 15700 = APPMODEL_ERROR_NO_PACKAGE
+            catch { return false; }
+        }
+    }
+
     public static string Version => typeof(Setup).Assembly.GetName().Version?.ToString(3) ?? "1.0.0";
     public static string DefaultDir => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Programs", AppName);
     static string StartMenuDir => Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Programs), AppName);

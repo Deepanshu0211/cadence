@@ -53,6 +53,13 @@ public partial class App : Application
         }
         base.OnStartup(e);
 
+        // Installed from the Microsoft Store (MSIX): Windows owns install/uninstall, so the app is only the app.
+        if (Setup.IsPackaged)
+        {
+            new MainWindow().Show();
+            return;
+        }
+
         var args = e.Args;
         bool Has(string f) => args.Any(a => a.Equals(f, StringComparison.OrdinalIgnoreCase));
         string Val(string f) { int i = Array.FindIndex(args, a => a.Equals(f, StringComparison.OrdinalIgnoreCase)); return i >= 0 && i + 1 < args.Length ? args[i + 1] : null; }

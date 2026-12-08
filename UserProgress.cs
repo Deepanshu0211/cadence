@@ -1,4 +1,4 @@
-﻿using System.IO;
+using System.IO;
 using System.Text.Json;
 
 namespace Cadence;
@@ -78,7 +78,7 @@ public class UserProgress
     public int TotalStars => CourseStars.Values.Sum();
     public int CourseDone => Course.All.Count(l => StarsOf(l.Id) > 0);
     public bool CourseComplete => CourseDone >= Course.Total;
-    /// First lesson without stars â€” the one to do next. Null when graduated.
+    /// First lesson without stars — the one to do next. Null when graduated.
     public Lesson CourseCurrent => Course.All.FirstOrDefault(l => StarsOf(l.Id) == 0);
     public bool LessonOpen(Lesson l)
     {
