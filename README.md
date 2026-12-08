@@ -6,20 +6,35 @@
 
 <p align="center">
   <b>Learn to type with all ten fingers — from never-touched-a-home-row to 80 wpm.</b><br>
-  A free, offline typing tutor for Windows with a real course, a typing test, and a level ladder that never ends.
+  A free, offline typing tutor for Windows with a real 59-lesson course, a typing test, and a level ladder that never ends.
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download for Windows</b></a> ·
-  <a href="#features">Features</a> ·
+  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/Deepanshu0211/cadence?label=download&style=for-the-badge&color=FF9F0A" alt="Download"></a>
+  <a href="../../releases"><img src="https://img.shields.io/github/downloads/Deepanshu0211/cadence/total?style=for-the-badge&color=1C1C1E" alt="Downloads"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1C1C1E?style=for-the-badge" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1C1C1E?style=for-the-badge" alt="Windows 10 and 11">
+</p>
+
+<p align="center">
+  <img src="docs/hero.gif" width="760" alt="All 59 lessons and their 177 stars filling in, then the app typing a home-row drill">
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ Download Cadence-Setup.exe</b></a> &nbsp;·&nbsp;
+  <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#build-from-source">Build</a>
 </p>
+
+<p align="center"><sub>No account · No ads · No tracking · Works offline · If Cadence helps you, a ⭐ helps other people find it.</sub></p>
 
 <p align="center">
   <img src="docs/lesson-intro.png" width="760" alt="A lesson intro with the keyboard and two hands showing which finger to use">
 </p>
 
 ## Why
+
+**Who it's for:** anyone who still looks at the keyboard or types with a few fingers, students learning to type for the first time, and developers who want to stop hunting for `{` and `;`.
 
 Most typing sites assume you already touch-type and just want to get faster. Cadence is for people who don't:
 it starts with how to sit and where your fingers rest, and walks you, key by key, all the way to mastery.
