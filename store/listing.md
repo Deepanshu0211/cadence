@@ -1,4 +1,4 @@
-# Microsoft Store listing — Cadence Typing
+﻿# Microsoft Store listing — Cadence Typing
 
 Paste each block into Partner Center → your app → Submission → **Store listings → English (United States)**.
 
@@ -8,10 +8,10 @@ Paste each block into Partner Center → your app → Submission → **Store lis
 Cadence Typing
 
 ## Short description (shown in search results; max 1,000 characters, keep it short)
-Learn to type with all ten fingers, from never touching the home row to 80 words a minute. A free, offline typing course with drawn hands that show which finger to use for every key.
+Free typing tutor and touch typing course. Learn to type with all ten fingers, from the home row to 80 WPM, with drawn hands that show which finger presses every key. Works offline, no account.
 
 ## Description
-Never learned to touch-type? Cadence Typing starts at the very beginning: how to sit, where your fingers rest, and which finger owns every key. Then it walks you, one or two keys at a time, all the way to real speed.
+Cadence Typing is a free typing tutor and touch typing course for beginners. Learn to type with all ten fingers: it starts with how to sit and where your fingers rest, then walks you key by key from the home row to 80 WPM. No account, no ads, and it works offline.
 
 THE COURSE: ZERO TO MASTER
 • 59 lessons in 11 units: home row, top row, bottom row, real words, capitals, punctuation, numbers, symbols, speed and mastery
@@ -52,14 +52,14 @@ Streaks, XP, ranks, heatmap and 23 achievements
 6 themes and 11 accent colours
 Works offline, no account, no ads
 
-## Search terms (max 7)
-typing tutor
-touch typing
-learn to type
-typing test
-typing practice
-keyboard lessons
-typing speed
+## Search terms (max 7, max 21 words total; the product name already covers "typing")
+touch typing course
+learn touch typing
+typing speed test
+WPM test
+keyboard practice
+ten finger typing
+typing lessons for beginners
 
 ## Screenshots (1366×768 or larger, PNG)
 Use the 1600×1000 images in `store/screenshots/`, in this order:
@@ -101,3 +101,4 @@ https://github.com/Deepanshu0211/cadence/issues
 
 **runFullTrust note:** Partner Center will ask why the app needs the restricted `runFullTrust` capability. Answer:
 > This is a classic Win32 desktop app (WPF) packaged with MSIX. runFullTrust is required for every desktop app converted to MSIX; the app uses no other restricted capabilities.
+
