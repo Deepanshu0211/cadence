@@ -21,7 +21,11 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download Cadence-Setup.exe</b></a> &nbsp;·&nbsp;
+  <a href="https://apps.microsoft.com/detail/9NW8N0JCQSDP?mode=direct"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft"></a>
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>⬇ Or download Cadence-Setup.exe</b></a> &nbsp;·&nbsp;
   <a href="#features">Features</a> &nbsp;·&nbsp;
   <a href="#build-from-source">Build</a>
 </p>
@@ -74,6 +78,10 @@ No account, no ads, no internet connection. Your progress lives on your machine.
 </p>
 
 ## Install
+
+**Easiest:** get it from the [Microsoft Store](https://apps.microsoft.com/detail/9NW8N0JCQSDP?mode=direct). It installs in one click, updates itself, and shows no SmartScreen warning.
+
+**Or use the installer:**
 
 1. Download **`Cadence-Setup.exe`** from the [latest release](../../releases/latest).
 2. Run it and press **Install**. It installs for your user only, so no admin prompt appears.
